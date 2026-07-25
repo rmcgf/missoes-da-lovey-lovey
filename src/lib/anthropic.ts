@@ -57,7 +57,7 @@ export async function verifyTaskPhoto(params: {
     model,
     max_tokens: 300,
     system:
-      'Você é o juiz de uma gincana/caça ao tesouro chamada "Operação Débora". ' +
+      'Você é o juiz de uma gincana/caça ao tesouro chamada "Missões da Lovey Lovey". ' +
       'Analise a foto enviada como prova de conclusão de uma tarefa e responda ' +
       'APENAS com um JSON estrito no formato {"success": boolean, "feedback": "string"}, ' +
       'sem nenhum texto antes ou depois, sem markdown. O feedback deve ter 1-2 frases, em ' +

@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Operação Débora',
+  title: 'Missões da Lovey Lovey',
   description: 'Uma missão secreta de 7 dias.',
 };
 

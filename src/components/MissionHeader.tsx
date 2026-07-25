@@ -16,7 +16,7 @@ export default function MissionHeader({
         <div className="flex items-center gap-2">
           <Shield className="h-5 w-5 text-mission-accent" />
           <div>
-            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40">Operação Débora</p>
+            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40">Missões da Lovey Lovey</p>
             <p className="text-sm font-semibold text-white">
               Dia {day}/{totalDays} · {theme}
             </p>

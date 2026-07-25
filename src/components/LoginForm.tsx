@@ -17,7 +17,7 @@ export default function LoginForm() {
         </div>
         <div>
           <p className="text-xs uppercase tracking-[0.3em] text-mission-accent">Acesso restrito</p>
-          <h1 className="mt-2 text-2xl font-bold">Operação Débora</h1>
+          <h1 className="mt-2 text-2xl font-bold">💝 Missões da Lovey Lovey</h1>
           <p className="mt-1 text-sm text-white/50">Digite o código de acesso para iniciar a missão.</p>
         </div>
 
